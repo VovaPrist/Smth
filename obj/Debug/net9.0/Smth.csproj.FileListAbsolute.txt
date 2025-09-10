@@ -1,0 +1,15 @@
+/Users/vova/Documents/TE24C/Smth/bin/Debug/net9.0/Smth
+/Users/vova/Documents/TE24C/Smth/bin/Debug/net9.0/Smth.deps.json
+/Users/vova/Documents/TE24C/Smth/bin/Debug/net9.0/Smth.runtimeconfig.json
+/Users/vova/Documents/TE24C/Smth/bin/Debug/net9.0/Smth.dll
+/Users/vova/Documents/TE24C/Smth/bin/Debug/net9.0/Smth.pdb
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.AssemblyInfoInputs.cache
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.AssemblyInfo.cs
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.csproj.CoreCompileInputs.cache
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.sourcelink.json
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.dll
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/refint/Smth.dll
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.pdb
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/Smth.genruntimeconfig.cache
+/Users/vova/Documents/TE24C/Smth/obj/Debug/net9.0/ref/Smth.dll
